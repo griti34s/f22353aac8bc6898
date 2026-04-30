@@ -1,0 +1,9 @@
+Video URL:
+https://griti34s.github.io/player/?list=https://raw.githubusercontent.com/griti34s/f22353aac8bc6898/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://griti34s.github.io/player/?list=https://raw.githubusercontent.com/griti34s/f22353aac8bc6898/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English (Full)): https://user-images.dizzyhost.tech/subtitles/028de141fed62b3d84851e428d4978ed.ass
+  - eng (English (Titles & Signs)): https://user-images.dizzyhost.tech/subtitles/b24806ed89f751e6b99fa5b0aa2da2b8.ass
